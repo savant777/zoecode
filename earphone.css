@@ -215,6 +215,7 @@
             bottom: -1vw;
             transform: translate(-50%, 100%);
             text-align: center;
+            line-height: 1.2em;
 
             .ep-song { font-weight: bold; }
             .ep-artist { font-size: min(1.25vw, 1.25rem); }
