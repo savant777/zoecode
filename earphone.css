@@ -27,6 +27,9 @@
     --ep-vinylp: gray;
     --ep-vinylp-pos: center;
     --ep-vinylp-size: cover;
+
+    --ep-song: 'Song title';
+    --ep-artist: 'Artist';
 }
 
 #zzzcode { position: relative; }
@@ -73,8 +76,6 @@
 }
 
 #earphone .ep-box {
-    --song: 'Song title'; --artist: 'Artist';
-
     width: 100%;
     aspect-ratio: 1/2;
     isolation: isolate;
