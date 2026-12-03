@@ -302,6 +302,11 @@
                 color: var(--dntrsh-b);
                 text-align: justify;
                 rotate: -1deg;
+                line-height: 1.8em;
+
+                .mycode_size {
+                    line-height: 0;
+                }
             }
 
             .dntrsh-ref {
