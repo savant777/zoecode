@@ -78,7 +78,7 @@
         display: flex;
         align-items: center;
         justify-content: center;
-        padding: min(8vw, 8rem) min(4vw, 4rem) min(12vw, 12rem);
+        padding: min(8vw, 8rem) min(4vw, 4rem) min(14vw, 14rem);
         
         font-family: 'Prompt', sans-serif;
         font-size: min(1.2vw, 1rem);
