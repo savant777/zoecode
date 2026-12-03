@@ -95,6 +95,7 @@
                 line-height: 1;
 
                 &::after {
+                    box-sizing: border-box;
                     content: "'s";
                     position: absolute;
                     bottom: 0;
@@ -102,7 +103,7 @@
                     transform: translate(80%, 30%) rotate(15deg);
 
                     width: min(4vw, 4rem);
-                    aspect-ratio: 1;
+                    height: min(4vw, 4rem);
                     border-radius: 50%;
                     background: var(--dntrsh-clr2);
 
@@ -111,7 +112,7 @@
                     line-height: 1;
                     text-align: center;
 
-                    padding: min(0.3vw, 0.3rem) min(0.3vw, 0.3rem) 0 0;
+                    padding: min(0.4vw, 0.3rem) min(0.3vw, 0.3rem) 0 0;
                 }
 
                 &+br { display: none; }
