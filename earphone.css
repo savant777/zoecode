@@ -1,36 +1,216 @@
-.music-card {
-  --ear-l-x: 23; --ear-l-y: 12;
-  --ear-r-x: 77; --ear-r-y: 28;
-  --joint-x: 40; --joint-y: 51;
-  --record-x: 75; --record-y: 75; --record-size: 40%;
-  --wire-width: 4px; --wire-color: white; --theme-color: #ff7900;
-  --photo-x: 50%; --photo-y: 50%; --photo: none;
-  --song: 'Song title'; --artist: 'Artist';
-  position: relative; width: 100%; max-width: 420px; aspect-ratio: 320 / 380;
-  isolation: isolate; overflow: hidden; background: var(--theme-color); color: white;
-  font: 14px system-ui, sans-serif;
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Noto+Sans+SC:wght@100..900&family=Noto+Sans+Thai:wght@100..900&family=Noto+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --ep-main: #ff8c00;
+    --ep-txt: #fff;
+
+    --ep-wireclr: #fff;
+    --ep-wirew: 4px;
+
+    --ep-l-x: 23;
+    --ep-l-y: 12;
+    --ep-r-x: 77;
+    --ep-r-y: 28;
+    --ep-joint-x: 40;
+    --ep-joint-y: 51;
+
+    --ep-vinyl-x: 75;
+    --ep-vinyl-y: 75;
+    --ep-vinyl-size: 40%;
+
+    --ep-star-size: 8%;
+
+    --ep-pic: gray;
+    --ep-pos: center;
+    --ep-size: cover;
+
+    --ep-vinylp: gray;
+    --ep-vinylp-pos: center;
+    --ep-vinylp-size: cover;
 }
-.music-card * { box-sizing: border-box; }
-.mc-photo { position: absolute; inset: 0 0 50%; background: #776a61 var(--photo) var(--photo-x) var(--photo-y) / cover no-repeat; }
-.mc-wire { position: absolute; overflow: visible; pointer-events: none; z-index: 2;
-  left: calc(min(var(--ax),var(--bx)) * 1%); top: calc(min(var(--ay),var(--by)) * 1%);
-  width: calc(max(.01, var(--bx) - var(--ax), var(--ax) - var(--bx)) * 1%);
-  height: calc(max(.01, var(--by) - var(--ay), var(--ay) - var(--by)) * 1%);
-  /* Positive or negative scale depending on endpoint order. */
-  transform: scaleX(clamp(-1, calc((var(--bx) - var(--ax)) * 100), 1)) scaleY(clamp(-1, calc((var(--by) - var(--ay)) * 100), 1));
+
+#zzzcode { position: relative; }
+#zzzcode * { box-sizing: border-box; }
+
+#zzzcode > a:first-child[href="https://discord.com/users/625292873914515456/"] {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: block;
+    width: max-content;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font: normal normal x-small/12px 'Google Sans Code', monospace;
+    letter-spacing: normal;
+    white-space: nowrap;
+    color: gray !important;
+    text-decoration: none;
 }
-.mc-wire path { fill: none; stroke: var(--wire-color); stroke-width: var(--wire-width); stroke-linecap: round; stroke-linejoin: round; }
-.mc-left { --ax: var(--ear-l-x); --ay: var(--ear-l-y); --bx: var(--joint-x); --by: var(--joint-y); }
-.mc-right { --ax: var(--ear-r-x); --ay: var(--ear-r-y); --bx: var(--joint-x); --by: var(--joint-y); }
-.mc-main { --ax: var(--joint-x); --ay: var(--joint-y); --bx: var(--record-x); --by: var(--record-y); }
-.mc-ear, .mc-joint, .mc-record, .mc-title { position: absolute; transform: translate(-50%, -50%); }
-.mc-ear { width: 8%; aspect-ratio: 1; background: var(--theme-color); clip-path: polygon(50% 0%,62% 35%,100% 38%,71% 62%,80% 100%,50% 78%,20% 100%,29% 62%,0% 38%,38% 35%); z-index: 3; }
-.mc-ear-l { left: calc(var(--ear-l-x) * 1%); top: calc(var(--ear-l-y) * 1%); }
-.mc-ear-r { left: calc(var(--ear-r-x) * 1%); top: calc(var(--ear-r-y) * 1%); }
-.mc-joint { left: calc(var(--joint-x) * 1%); top: calc(var(--joint-y) * 1%); width: calc(var(--wire-width) * 2.5); height: calc(var(--wire-width) * 5); border-radius: 99px; background: var(--wire-color); z-index: 3; }
-.mc-record { left: calc(var(--record-x) * 1%); top: calc(var(--record-y) * 1%); width: var(--record-size); aspect-ratio: 1; border-radius: 50%; z-index: 4; background: repeating-radial-gradient(circle,transparent 0 3px,#ffffff12 4px 5px), conic-gradient(#111,#353535,#101010,#303030,#111); box-shadow: 0 3px 9px #0005; }
-.mc-record::before { content: ''; position: absolute; inset: 25%; border-radius: 50%; background: var(--theme-color); }
-.mc-record::after { content: ''; position: absolute; inset: 48%; border-radius: 50%; background: #171717; }
-.mc-title { left: calc(var(--record-x) * 1%); top: calc(var(--record-y) * 1% + var(--record-size) * .42105263 + 3%); transform: translateX(-50%); text-align: center; z-index: 5; white-space: nowrap; font-size: 12px; }
-.mc-title::before { content: var(--song); display: block; font-weight: 600; }
-.mc-title::after { content: var(--artist); display: block; font-size: 10px; }
+
+#zzzcode > a:first-child[href="https://discord.com/users/625292873914515456/"] ~ div:first-child { position: relative; }
+  
+#zzzcode::after {
+    content: "";
+    display: block;
+    height: 1rem;
+}
+
+#zzzcode > a:first-child[href="https://discord.com/users/625292873914515456/"]::after {
+    content: "z_";
+    display: block;
+}
+  
+#zzzcode:hover > a:first-child[href="https://discord.com/users/625292873914515456/"]::after {
+    content: "©zzzcode_";
+    font: normal 400 x-small/12px 'Google Sans Code', monospace;
+    font-variant: normal;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+#earphone .ep-box {
+    --song: 'Song title'; --artist: 'Artist';
+
+    width: 100%;
+    aspect-ratio: 1/2;
+    isolation: isolate;
+    overflow: hidden;
+    background: var(--ep-main);
+    color: var(--ep-txt);
+    font-family: 'Noto Sans', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans Thai', sans-serif;
+    font-size: min(1vw, 1rem);
+
+    .ep-pic {
+        position: absolute;
+        inset: 0 0 50%;
+        background: var(--ep-pic) var(--ep-pos)/var(--ep-size) no-repeat;
+    }
+
+    .ep-wire {
+        position: absolute;
+        overflow: visible;
+        pointer-events: none;
+        z-index: 2;
+        left: calc(min(var(--ax),var(--bx)) * 1%);
+        top: calc(min(var(--ay),var(--by)) * 1%);
+        width: calc(max(.01, var(--bx) - var(--ax), var(--ax) - var(--bx)) * 1%);
+        height: calc(max(.01, var(--by) - var(--ay), var(--ay) - var(--by)) * 1%);
+        /* Positive or negative scale depending on endpoint order. */
+        transform: scaleX(clamp(-1, calc((var(--bx) - var(--ax)) * 100), 1)) scaleY(clamp(-1, calc((var(--by) - var(--ay)) * 100), 1));
+
+        path {
+            fill: none;
+            stroke: var(--ep-wireclr);
+            stroke-width: var(--ep-wirew);
+            stroke-linecap: round;
+            stroke-linejoin: round;
+        }
+
+        &[left] {
+            --ax: var(--ep-l-x);
+            --ay: var(--ep-l-y);
+            --bx: var(--ep-joint-x);
+            --by: var(--ep-joint-y);
+        }
+
+        &[right] {
+            --ax: var(--ep-r-x);
+            --ay: var(--ep-r-y);
+            --bx: var(--ep-joint-x);
+            --by: var(--ep-joint-y);
+        }
+
+        &[main] {
+            --ax: var(--ep-joint-x);
+            --ay: var(--ep-joint-y);
+            --bx: var(--ep-vinyl-x);
+            --by: var(--ep-vinyl-y);
+        }
+    }
+
+    .ep-star, .ep-joint, .ep-vinyl, .ep-title {
+        position: absolute;
+        transform: translate(-50%, -50%);
+    }
+
+    .ep-star {
+        width: var(--ep-star-size);
+        aspect-ratio: 1;
+        background: var(--ep-main);
+        clip-path: polygon(50% 0%,62% 35%,100% 38%,71% 62%,80% 100%,50% 78%,20% 100%,29% 62%,0% 38%,38% 35%);
+        z-index: 3;
+
+        &[left] {
+            left: calc(var(--ep-l-x) * 1%);
+            top: calc(var(--ep-l-y) * 1%);
+        }
+
+        &[right] {
+            left: calc(var(--ep-r-x) * 1%);
+            top: calc(var(--ep-r-y) * 1%);
+        }
+    }
+
+    .ep-joint {
+        left: calc(var(--ep-joint-x) * 1%);
+        top: calc(var(--ep-joint-y) * 1%);
+        width: calc(var(--ep-wirew) * 2.5);
+        height: calc(var(--ep-wirew) * 5);
+        border-radius: 99px;
+        background: var(--ep-wireclr);
+        z-index: 3;
+    }
+
+    .ep-vinyl {
+        left: calc(var(--ep-vinyl-x) * 1%);
+        top: calc(var(--ep-vinyl-y) * 1%);
+        width: var(--ep-vinyl-size);
+        aspect-ratio: 1;
+        border-radius: 50%;
+        z-index: 4;
+        
+        background: repeating-radial-gradient(circle, transparent 0 3px, #ffffff12 4px 5px), conic-gradient(#111, #353535, #101010, #303030, #111);
+        box-shadow: 0 3px 9px #0005;
+
+        &::before {
+            content: "";
+            position: absolute;
+            inset: 25%;
+            border-radius: 50%;
+            background: var(--ep-vinylp) var(--ep-vinylp-pos)/var(--ep-vinylp-size) no-repeat;
+        }
+
+        &::after {
+            content: "";
+            position: absolute;
+            inset: 48%;
+            border-radius: 50%;
+            background: #171717;
+        }
+    }
+
+    .ep-title {
+        left: calc(var(--ep-vinyl-x) * 1%);
+        top: calc(var(--ep-vinyl-y) * 1% + var(--ep-vinyl-size) * .42105263 + 3%);
+        transform: translateX(-50%);
+        text-align: center;
+        z-index: 5;
+        white-space: nowrap;
+
+        &::before {
+            content: var(--ep-song);
+            display: block;
+            font-weight: bold;
+        }
+
+        &::after {
+            content: var(--ep-artist);
+            display: block;
+            font-size: min(0.8125vw, 0.8125rem);
+        }
+    }
+}
