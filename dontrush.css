@@ -282,6 +282,7 @@
     }
 
     #dontrush-post.dntrsh-box {
+        anchor-scope: --dntrsh-paper;
         position: relative;
         width: 100%;
         aspect-ratio: 16/9;
@@ -302,6 +303,20 @@
             min-width: 400px;
             min-height: fit-content;
             padding-top: min(2vw, 2rem);
+
+            .dntrsh-sticker {
+                --dntrsh-stsize: min(10vw, 10rem);
+                --dntrsh-stratio: 1;
+
+                position: relative;
+                z-index: 2;
+                width: var(--dntrsh-stsize);
+                aspect-ratio: var(--dntrsh-stratio);
+                margin-bottom: calc(-1 * var(--dntrsh-stsize) / (var(--dntrsh-stratio)));
+                translate: var(--dntrsh-stpos, 0 0);
+                background: var(--dntrsh-sticker) center/contain no-repeat;
+                pointer-events: none;
+            }
         }
 
         .dntrsh-section[l] {
@@ -376,7 +391,8 @@
                 text-align: justify;
                 rotate: -1deg;
                 line-height: 1.8em;
-
+                anchor-name: --dntrsh-paper;
+                
                 .mycode_size {
                     line-height: 0;
                 }
@@ -418,6 +434,10 @@
                     scrollbar-width: none;
                 }
             }
+
+            &:has(.dntrsh-talk) .dntrsh-ref {
+                margin-top: min(3vw, 3rem);
+            }
         }
 
         details.dntrsh-comment > br:first-of-type { display: none; }
@@ -430,17 +450,28 @@
         details.dntrsh-comment > summary + br { display: none; }
 
         details.dntrsh-comment {
-            position: absolute;
-            inset: 0;
-            background: transparent;
+            position: static;
             pointer-events: none;
-            transition: background 0.3s;
+            
+            &::before {
+                content: "";
+                position: absolute;
+                inset: 0;
+                z-index: 8;
+                background: transparent;
+                transition: background 0.3s;
+                pointer-events: none;
+            }
 
             > summary {
                 position: absolute;
-                z-index: 10;
-                bottom: min(21vw, 265px);
-                right: min(3vw, 2.5rem);
+                z-index: 11;
+                
+                position-anchor: --dntrsh-paper;
+                top: anchor(bottom);
+                right: anchor(right);
+                bottom: auto;
+                transform: translate(5%, -20%);
 
                 display: block;
                 width: fit-content;
@@ -456,6 +487,13 @@
                 cursor: pointer;
                 box-shadow: 1px 1px min(1vw, 1rem) 1px #00000080;
                 pointer-events: auto;
+
+                @supports not (top: anchor(bottom)) {
+                    top: auto;
+                    bottom: min(21vw, 265px);
+                    right: min(3vw, 2.5rem);
+                    transform: none;
+                }
 
                 &::before { content: "Comments"; }
             }
@@ -520,9 +558,21 @@
         }
 
         details.dntrsh-comment[open] {
-            background: rgba(0,0,0,0.8);
-
-            > summary::before { content: "Close"; }
+            &::before {
+                background: rgba(0,0,0,0.8);
+            }
+        
+            > summary {
+                z-index: 9;
+        
+                &::before {
+                    content: "Close";
+                }
+            }
+        
+            .dntrsh-comment-content {
+                z-index: 10;
+            }
         }
 
         &::after {
