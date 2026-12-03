@@ -310,8 +310,7 @@
                 aspect-ratio: 16/9;
                 background: var(--dntrsh-clr3);
                 padding: min(1vw, 1rem);
-                overflow: auto;
-                scrollbar-width: 0;
+                overflow: visible;
 
                 &::before {
                     content: "Ref.";
@@ -321,14 +320,23 @@
                     rotate: -10deg;
                     width: fit-content;
                     color: var(--dntrsh-w);
-                    
-                    font-family:'Oldschool Tag', sans-serif;
+                    z-index: 2;
+                    pointer-events: none;
+
+                    font-family: 'Oldschool Tag', sans-serif;
                     font-size: min(3vw, 3rem);
                     font-weight: bolder;
                     line-height: 1;
                     text-align: center;
                     -webkit-text-stroke: min(0.8vw, 0.8rem) var(--dntrsh-b);
                     paint-order: stroke fill;
+                }
+
+                .dntrsh-ref-content {
+                    position: absolute;
+                    inset: min(1vw, 1rem);
+                    overflow: auto;
+                    scrollbar-width: none;
                 }
             }
         }
