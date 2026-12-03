@@ -1,0 +1,36 @@
+.music-card {
+  --ear-l-x: 23; --ear-l-y: 12;
+  --ear-r-x: 77; --ear-r-y: 28;
+  --joint-x: 40; --joint-y: 51;
+  --record-x: 75; --record-y: 75; --record-size: 40%;
+  --wire-width: 4px; --wire-color: white; --theme-color: #ff7900;
+  --photo-x: 50%; --photo-y: 50%; --photo: none;
+  --song: 'Song title'; --artist: 'Artist';
+  position: relative; width: 100%; max-width: 420px; aspect-ratio: 320 / 380;
+  isolation: isolate; overflow: hidden; background: var(--theme-color); color: white;
+  font: 14px system-ui, sans-serif;
+}
+.music-card * { box-sizing: border-box; }
+.mc-photo { position: absolute; inset: 0 0 50%; background: #776a61 var(--photo) var(--photo-x) var(--photo-y) / cover no-repeat; }
+.mc-wire { position: absolute; overflow: visible; pointer-events: none; z-index: 2;
+  left: calc(min(var(--ax),var(--bx)) * 1%); top: calc(min(var(--ay),var(--by)) * 1%);
+  width: calc(max(.01, var(--bx) - var(--ax), var(--ax) - var(--bx)) * 1%);
+  height: calc(max(.01, var(--by) - var(--ay), var(--ay) - var(--by)) * 1%);
+  /* Positive or negative scale depending on endpoint order. */
+  transform: scaleX(clamp(-1, calc((var(--bx) - var(--ax)) * 100), 1)) scaleY(clamp(-1, calc((var(--by) - var(--ay)) * 100), 1));
+}
+.mc-wire path { fill: none; stroke: var(--wire-color); stroke-width: var(--wire-width); stroke-linecap: round; stroke-linejoin: round; }
+.mc-left { --ax: var(--ear-l-x); --ay: var(--ear-l-y); --bx: var(--joint-x); --by: var(--joint-y); }
+.mc-right { --ax: var(--ear-r-x); --ay: var(--ear-r-y); --bx: var(--joint-x); --by: var(--joint-y); }
+.mc-main { --ax: var(--joint-x); --ay: var(--joint-y); --bx: var(--record-x); --by: var(--record-y); }
+.mc-ear, .mc-joint, .mc-record, .mc-title { position: absolute; transform: translate(-50%, -50%); }
+.mc-ear { width: 8%; aspect-ratio: 1; background: var(--theme-color); clip-path: polygon(50% 0%,62% 35%,100% 38%,71% 62%,80% 100%,50% 78%,20% 100%,29% 62%,0% 38%,38% 35%); z-index: 3; }
+.mc-ear-l { left: calc(var(--ear-l-x) * 1%); top: calc(var(--ear-l-y) * 1%); }
+.mc-ear-r { left: calc(var(--ear-r-x) * 1%); top: calc(var(--ear-r-y) * 1%); }
+.mc-joint { left: calc(var(--joint-x) * 1%); top: calc(var(--joint-y) * 1%); width: calc(var(--wire-width) * 2.5); height: calc(var(--wire-width) * 5); border-radius: 99px; background: var(--wire-color); z-index: 3; }
+.mc-record { left: calc(var(--record-x) * 1%); top: calc(var(--record-y) * 1%); width: var(--record-size); aspect-ratio: 1; border-radius: 50%; z-index: 4; background: repeating-radial-gradient(circle,transparent 0 3px,#ffffff12 4px 5px), conic-gradient(#111,#353535,#101010,#303030,#111); box-shadow: 0 3px 9px #0005; }
+.mc-record::before { content: ''; position: absolute; inset: 25%; border-radius: 50%; background: var(--theme-color); }
+.mc-record::after { content: ''; position: absolute; inset: 48%; border-radius: 50%; background: #171717; }
+.mc-title { left: calc(var(--record-x) * 1%); top: calc(var(--record-y) * 1% + var(--record-size) * .42105263 + 3%); transform: translateX(-50%); text-align: center; z-index: 5; white-space: nowrap; font-size: 12px; }
+.mc-title::before { content: var(--song); display: block; font-weight: 600; }
+.mc-title::after { content: var(--artist); display: block; font-size: 10px; }
