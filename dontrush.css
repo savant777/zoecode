@@ -313,7 +313,7 @@
                 width: var(--dntrsh-stsize);
                 aspect-ratio: var(--dntrsh-stratio);
                 margin-bottom: calc(-1 * var(--dntrsh-stsize) / (var(--dntrsh-stratio)));
-                translate: var(--dntrsh-stpos, 0 0);
+                transform: translate(var(--dntrsh-stx, 0%), var(--dntrsh-sty, 0%));
                 background: var(--dntrsh-sticker) center/contain no-repeat;
                 pointer-events: none;
             }
