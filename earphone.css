@@ -75,7 +75,7 @@
     text-transform: none;
 }
 
-#earphone .ep-box {
+#earphone.ep-box {
     width: 100%;
     aspect-ratio: 1/2;
     isolation: isolate;
