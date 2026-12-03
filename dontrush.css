@@ -161,6 +161,8 @@
                     font-weight: 500;
                     clip-path: polygon(0 0, calc(100% - var(--fold)) 0, 100% var(--fold), 100% 100%, 0 100%);
                     transition: clip-path .3s ease, background-color .3s ease, transform .3s ease;
+                    will-change: transform, clip-path;
+                    backface-visibility: hidden;
 
                     &::before {
                         content: "";
@@ -181,8 +183,14 @@
                     &:hover {
                         background-color: var(--hover-bg);
                         transform: scale(1.05);
-                        clip-path: polygon(0 0, 100% 0, 100% 0, 100% 100%, 0 100%);
-
+                        clip-path: polygon(
+                            0 0,
+                            calc(100% - var(--fold)) 0,
+                            100% var(--fold),
+                            100% 100%,
+                            0 100%
+                        );
+                    
                         &::before {
                             transform: translate(100%, -100%);
                             opacity: 0;
