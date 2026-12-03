@@ -155,8 +155,8 @@
                     display: inline-block;
                     width: fit-content;
                     padding: min(0.25vw, 0.25rem) min(1.5vw, 1.5rem);
-                    background: var(--dntrsh-fg);
-                    color: var(--dntrsh-txt) !important;
+                    background: var(--dntrsh-w);
+                    color: var(--dntrsh-b) !important;
                     border: var(--border) solid;
                     font-weight: 500;
                     clip-path: polygon(0 0, calc(100% - var(--fold)) 0, 100% var(--fold), 100% 100%, 0 100%);
