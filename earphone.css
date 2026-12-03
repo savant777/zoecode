@@ -27,9 +27,16 @@
     --ep-vinylp: gray;
     --ep-vinylp-pos: center;
     --ep-vinylp-size: cover;
+}
 
-    --ep-song: 'Song title';
-    --ep-artist: 'Artist';
+@keyframes ep-play {
+    0% { rotate: 0deg; }
+    100% { rotate: 360deg; }
+}
+
+@-webkit-keyframes ep-play {
+    0% { rotate: 0deg; }
+    100% { rotate: 360deg; }
 }
 
 #zzzcode { position: relative; }
@@ -167,31 +174,38 @@
         z-index: 3;
     }
 
-    .ep-vinyl {
+    .ep-vinyl-set {
         left: calc(var(--ep-vinyl-x) * 1%);
         top: calc(var(--ep-vinyl-y) * 1%);
         width: var(--ep-vinyl-size);
         aspect-ratio: 1;
-        border-radius: 50%;
-        z-index: 4;
         
-        background: repeating-radial-gradient(circle, transparent 0 3px, #ffffff12 4px 5px), conic-gradient(#111, #353535, #101010, #303030, #111);
-        box-shadow: 0 3px 9px #0005;
-
-        &::before {
-            content: "";
+        .ep-vinyl {
             position: absolute;
-            inset: 25%;
+            inset: 0;
             border-radius: 50%;
-            background: var(--ep-vinylp) var(--ep-vinylp-pos)/var(--ep-vinylp-size) no-repeat;
-        }
+            z-index: 4;
+            
+            background: repeating-radial-gradient(circle, transparent 0 3px, #ffffff12 4px 5px), conic-gradient(#111, #353535, #101010, #303030, #111);
+            box-shadow: 0 3px 9px #0005;
 
-        &::after {
-            content: "";
-            position: absolute;
-            inset: 48%;
-            border-radius: 50%;
-            background: #171717;
+            animation: ep-play 2s linear infinite;
+
+            &::before {
+                content: "";
+                position: absolute;
+                inset: 25%;
+                border-radius: 50%;
+                background: var(--ep-vinylp) var(--ep-vinylp-pos)/var(--ep-vinylp-size) no-repeat;
+            }
+
+            &::after {
+                content: "";
+                position: absolute;
+                inset: 48%;
+                border-radius: 50%;
+                background: #171717;
+            }
         }
 
         .ep-title {
@@ -203,17 +217,8 @@
             z-index: 5;
             white-space: nowrap;
 
-            &::before {
-                content: var(--ep-song);
-                display: block;
-                font-weight: bold;
-            }
-
-            &::after {
-                content: var(--ep-artist);
-                display: block;
-                font-size: min(1.625vw, 1.625rem);
-            }
+            .ep-song { font-weight: bold; }
+            .ep-artist { font-size: min(1.25vw, 1.25rem); }
         }
     }
 }
