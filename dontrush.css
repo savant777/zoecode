@@ -434,10 +434,6 @@
                     scrollbar-width: none;
                 }
             }
-
-            &:has(.dntrsh-talk) .dntrsh-ref {
-                margin-top: min(3vw, 3rem);
-            }
         }
 
         details.dntrsh-comment > br:first-of-type { display: none; }
@@ -573,6 +569,10 @@
             .dntrsh-comment-content {
                 z-index: 10;
             }
+        }
+
+        &:has(details.dntrsh-comment) .dntrsh-ref {
+            margin-top: min(3vw, 3rem);
         }
 
         &::after {
