@@ -383,6 +383,7 @@
             .dntrsh-ref {
                 position: relative;
                 width: min(40vw, 30rem);
+                max-width: 100%;
                 aspect-ratio: 16/9;
                 background: var(--dntrsh-clr3);
                 padding: min(1vw, 1rem);
