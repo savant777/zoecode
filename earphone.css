@@ -77,13 +77,14 @@
 
 #earphone.ep-box {
     width: 100%;
-    aspect-ratio: 1/2;
+    aspect-ratio: 1255 / 1894;
+    height: 100%;
     isolation: isolate;
     overflow: hidden;
     background: var(--ep-main);
     color: var(--ep-txt);
     font-family: 'Noto Sans', 'Noto Sans SC', 'Noto Sans JP', 'Noto Sans Thai', sans-serif;
-    font-size: min(1vw, 1rem);
+    font-size: min(2vw, 2rem);
 
     .ep-pic {
         position: absolute;
@@ -133,7 +134,7 @@
         }
     }
 
-    .ep-star, .ep-joint, .ep-vinyl, .ep-title {
+    .ep-star, .ep-joint, .ep-vinyl {
         position: absolute;
         transform: translate(-50%, -50%);
     }
@@ -192,26 +193,27 @@
             border-radius: 50%;
             background: #171717;
         }
-    }
 
-    .ep-title {
-        left: calc(var(--ep-vinyl-x) * 1%);
-        top: calc(var(--ep-vinyl-y) * 1% + var(--ep-vinyl-size) * .42105263 + 3%);
-        transform: translateX(-50%);
-        text-align: center;
-        z-index: 5;
-        white-space: nowrap;
+        .ep-title {
+            position: absolute;
+            left: 50%;
+            bottom: -1vw;
+            transform: translate(-50%, 100%);
+            text-align: center;
+            z-index: 5;
+            white-space: nowrap;
 
-        &::before {
-            content: var(--ep-song);
-            display: block;
-            font-weight: bold;
-        }
+            &::before {
+                content: var(--ep-song);
+                display: block;
+                font-weight: bold;
+            }
 
-        &::after {
-            content: var(--ep-artist);
-            display: block;
-            font-size: min(0.8125vw, 0.8125rem);
+            &::after {
+                content: var(--ep-artist);
+                display: block;
+                font-size: min(1.625vw, 1.625rem);
+            }
         }
     }
 }
