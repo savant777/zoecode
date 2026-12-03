@@ -172,6 +172,8 @@
         border-radius: 99px;
         background: var(--ep-wireclr);
         z-index: 3;
+        rotate: -15deg;
+        translate: 30%;
     }
 
     .ep-vinyl-set {
