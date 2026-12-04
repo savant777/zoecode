@@ -27,6 +27,12 @@
     --ep-vinylp: gray;
     --ep-vinylp-pos: center;
     --ep-vinylp-size: cover;
+
+    --ep-shape-pos: center;
+    --ep-shape-size: contain;
+
+    --ep-l-rot: 0deg;
+    --ep-r-rot: 0deg;
 }
 
 @keyframes ep-play {
@@ -150,17 +156,71 @@
         width: var(--ep-star-size);
         aspect-ratio: 1;
         background: var(--ep-main);
-        clip-path: polygon(50% 0%,62% 35%,100% 38%,71% 62%,80% 100%,50% 78%,20% 100%,29% 62%,0% 38%,38% 35%);
         z-index: 3;
+
+        /* Default: Star */
+        clip-path: polygon(
+            50% 0%, 62% 35%, 100% 38%, 71% 62%,
+            80% 100%, 50% 78%, 20% 100%, 29% 62%,
+            0% 38%, 38% 35%
+        );
 
         &[left] {
             left: calc(var(--ep-l-x) * 1%);
             top: calc(var(--ep-l-y) * 1%);
+            rotate: var(--ep-l-rot, 0deg);
         }
 
         &[right] {
             left: calc(var(--ep-r-x) * 1%);
             top: calc(var(--ep-r-y) * 1%);
+            rotate: var(--ep-r-rot, 0deg);
+        }
+
+        /* Circle */
+        &[shape="circle"] {
+            clip-path: circle(50%);
+        }
+
+        /* Heart */
+        &[shape="heart"] {
+            clip-path: none;
+            --ep-shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cpath d='M50 95 L9 54 A27 27 0 0 1 50 19 A27 27 0 0 1 91 54 Z'/%3E%3C/svg%3E");
+        }
+
+        /* Starburst */
+        &[shape="starburst"] {
+            clip-path: polygon(
+                50% 0%, 57.8% 21%, 75% 6.7%, 71.2% 28.8%,
+                93.3% 25%, 79% 42.2%, 100% 50%, 79% 57.8%,
+                93.3% 75%, 71.2% 71.2%, 75% 93.3%, 57.8% 79%,
+                50% 100%, 42.2% 79%, 25% 93.3%, 28.8% 71.2%,
+                6.7% 75%, 21% 57.8%, 0% 50%, 21% 42.2%,
+                6.7% 25%, 28.8% 28.8%, 25% 6.7%, 42.2% 21%
+            );
+        }
+
+        /* Flower */
+        &[shape="flower"] {
+            clip-path: none;
+            --ep-shape: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Cg fill='black'%3E%3Ccircle cx='50' cy='50' r='38'/%3E%3Ccircle cx='50' cy='12' r='12'/%3E%3Ccircle cx='69' cy='17.1' r='12'/%3E%3Ccircle cx='82.9' cy='31' r='12'/%3E%3Ccircle cx='88' cy='50' r='12'/%3E%3Ccircle cx='82.9' cy='69' r='12'/%3E%3Ccircle cx='69' cy='82.9' r='12'/%3E%3Ccircle cx='50' cy='88' r='12'/%3E%3Ccircle cx='31' cy='82.9' r='12'/%3E%3Ccircle cx='17.1' cy='69' r='12'/%3E%3Ccircle cx='12' cy='50' r='12'/%3E%3Ccircle cx='17.1' cy='31' r='12'/%3E%3Ccircle cx='31' cy='17.1' r='12'/%3E%3C/g%3E%3C/svg%3E");
+        }
+
+        /* Rhombus */
+        &[shape="rhombus"] {
+            clip-path: polygon(
+                50% 0%, 100% 50%, 50% 100%, 0% 50%
+            );
+        }
+
+        /* Mask-based shapes */
+        &[shape="heart"],
+        &[shape="flower"],
+        &[shape="custom"] {
+            clip-path: none;
+            -webkit-mask: var(--ep-shape) var(--ep-shape-pos)/var(--ep-shape-size) no-repeat;
+            mask: var(--ep-shape) var(--ep-shape-pos)/var(--ep-shape-size) no-repeat;
+            mask-mode: alpha;
         }
     }
 
