@@ -147,16 +147,19 @@
         }
     }
 
-    .ep-star, .ep-joint, .ep-vinyl-set {
+    .ep-joint, .ep-vinyl-set {
         position: absolute;
         transform: translate(-50%, -50%);
     }
 
     .ep-star {
+        position: absolute;
         width: var(--ep-star-size);
         aspect-ratio: 1;
         background: var(--ep-main);
         z-index: 3;
+        transform-origin: center center;
+        transform-box: border-box;
 
         /* Default: Star */
         clip-path: polygon(
@@ -168,13 +171,13 @@
         &[left] {
             left: calc(var(--ep-l-x) * 1%);
             top: calc(var(--ep-l-y) * 1%);
-            rotate: var(--ep-l-rot, 0deg);
+            transform: translate(-50%, -50%) rotate(var(--ep-l-rot, 0deg));
         }
 
         &[right] {
             left: calc(var(--ep-r-x) * 1%);
             top: calc(var(--ep-r-y) * 1%);
-            rotate: var(--ep-r-rot, 0deg);
+            transform: translate(-50%, -50%) rotate(var(--ep-r-rot, 0deg));
         }
 
         /* Circle */
