@@ -311,6 +311,11 @@
             transform: translate(-50%, 50%);
         }
 
+        hr.cotynew-hr {
+            margin-block: 2rem;
+            background: var(--coty-txt);
+        }
+
         h1 {
             margin: 0;
             font-family: 'Heavitas', sans-serif;
