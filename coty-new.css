@@ -1,0 +1,570 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Thai+Looped:wght@100;200;300;400;500;600;700;800;900&display=swap');
+@import url('https://fonts.cdnfonts.com/css/caneta-script-personal-use');
+@import url('https://fonts.cdnfonts.com/css/heavitas');
+@import url('https://fonts.cdnfonts.com/css/thesignature');
+@import url('https://fonts.cdnfonts.com/css/jmh-typewriter');
+
+@font-face {
+    font-family: 'KC Leftovers Plus';
+    src: url('https://savant777.github.io/zoecode/font/KC Leftovers Plus.ttf') format('truetype');
+}
+
+:root {
+    --coty-pic: black;
+    --coty-pos: center;
+    --coty-size: cover;
+
+    --coty-bg: #f6eee3;
+    --coty-txt: #000;
+    --coty-primary: #c83939;
+
+    interpolate-size: allow-keywords;
+}
+
+#COTY { position: relative; }
+#COTY * { box-sizing: border-box; }
+
+#COTY > a:first-child[href="https://discord.com/users/625292873914515456/"] {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: block;
+    width: max-content;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font: normal normal x-small/12px 'Google Sans Code', monospace;
+    letter-spacing: normal;
+    white-space: nowrap;
+    color: gray !important;
+    text-decoration: none;
+}
+
+#COTY > a:first-child[href="https://discord.com/users/625292873914515456/"] ~ div:first-child { position: relative; }
+  
+#COTY::after {
+    content: "";
+    display: block;
+    height: 1rem;
+}
+
+#COTY > a:first-child[href="https://discord.com/users/625292873914515456/"]::after {
+    content: "z_";
+    display: block;
+}
+  
+#COTY:hover > a:first-child[href="https://discord.com/users/625292873914515456/"]::after {
+    content: "©zzzcode_";
+    font: normal 400 x-small/12px 'Google Sans Code', monospace;
+    font-variant: normal;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+#COTY {
+    details.cotynew-dt > br:first-of-type { display: none; }
+    details.cotynew-dt > summary {
+        list-style: none;
+        cursor: pointer;
+    }
+    details.cotynew-dt > summary::marker, 
+    details.cotynew-dt > summary::-webkit-details-marker,
+    details.cotynew-dt > summary + br { display: none; }
+
+    details.cotynew-dt::details-content {
+        height: 0;
+        overflow: hidden;
+        transition: height 0.3s ease-in-out, content-visibility 0.3s allow-discrete;
+    }
+
+    details.cotynew-dt[open]::details-content { height: auto; }
+
+    h1.cotynew-title {
+        margin-block: 0 1rem;
+        font-family: 'Noto Sans Thai Looped', sans-serif;
+        text-align: center;
+
+        & + br { display: none; }
+    }
+
+    #COTYTHREAD.cotynew-box {
+        position: relative;
+        width: 1000px;
+        max-width: 100%;
+        margin: auto;
+        background-color: var(--coty-bg);
+        background-image: url(https://iili.io/2wsO2sI.png);
+        background-blend-mode: multiply;
+        overflow: hidden;
+
+        padding: 6rem 4rem;
+        @media screen and (max-width: 1150px) { padding: 4rem 3rem; }
+
+        font-family: 'Noto Sans Thai Looped', sans-serif;
+        font-size: clamp(14px, 1vw, 17px);
+        color: var(--coty-txt);
+
+        &::before, &::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 40px;
+            background: radial-gradient(#131313 10px, transparent 11px) 40px 50% / 40px 40px;
+        }
+
+        &::before {
+            top: 0;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        &::after {
+            bottom: 0;
+            left: 50%;
+            transform: translate(-50%, 50%);
+        }
+
+        .cotynew-logo {
+            display: flex;
+            justify-content: space-between;
+
+            h1 {
+                margin: 0;
+                font-family: 'Heavitas', sans-serif;
+                font-size: clamp(3.1875rem, -1.2065rem + 7.1739vw, 5.25rem);
+                font-weight: normal;
+                text-transform: uppercase;
+
+                & + br { display: none; }
+
+                p {
+                    margin: 0;
+                    font-family: 'Thesignature', sans-serif;
+                    font-size: 2.065em;
+                    color: var(--coty-primary);
+                    text-transform: lowercase;
+                    text-align: end;
+                    line-height: 0.7;
+                    margin-top: -0.5em;
+                    margin-right: -0.03em;
+                }
+            }
+
+            hr {
+                margin: 0;
+                margin-left: 0.03em;
+                width: min(0.2vw, 3px);
+                height: unset;
+                max-height: 180px;
+                background: var(--coty-txt);
+            }
+
+            .cotynew-year {
+                display: flex;
+                align-items: end;
+                line-height: 1;
+                margin-block: 3vw;
+                column-gap: 0.7em;
+
+                p {
+                    margin: 0;
+                    text-transform: uppercase;
+                    font-size: min(0.9vw, 1rem);
+                    margin-bottom: 1em;
+                }
+
+                h2 {
+                    margin: 0;
+                    font-family: 'JMH Typewriter', sans-serif;
+                    font-size: clamp(52px, 5vw, 84px);
+                    font-weight: 500;
+                    color: var(--coty-primary);
+
+                    & + br { display: none; }
+                }
+            }
+        }
+
+        .cotynew-date {
+            text-transform: uppercase;
+            font-weight: 600;
+            padding-inline-start: 1.5rem;
+        }
+
+        hr.cotynew-hr {
+            margin-block: 2rem;
+            background: var(--coty-txt);
+        }
+
+        .cotynew-content {
+            position: relative;
+
+            p {
+                text-indent: 3rem;
+                margin-block-start: 0;
+            }
+
+            h3 { 
+                margin-block: 0 1rem;
+                text-align: center;
+
+                & + br { display: none; }
+            }
+
+            span.mycode_b { font-weight: 600 !important; }
+
+            trophy#\31, trophy#\32, trophy#\33, trophy#\34 { position: absolute; }
+            trophy + br { display: none; }
+            
+            trophy#\31 {
+                width: 75px;
+                aspect-ratio: 300/508;
+                transform: rotate(8.45deg);
+                top: -8rem;
+                right: -2rem;
+                background: url(https://iili.io/2wZpezG.png) center/contain no-repeat;
+
+                @media screen and (max-width: 1150px) {
+                    width: 70px;
+                    top: -7rem;
+                }
+            }
+
+            trophy#\32 {
+                width: 50px;
+                aspect-ratio: 300/561;
+                transform: rotate(-13.96deg);
+                top: -5rem;
+                left: -2rem;
+                background: url(https://iili.io/2wZp4d7.png) center/contain no-repeat;
+            }
+
+            trophy#\33 {
+                width: 40px;
+                aspect-ratio: 300/707;
+                transform: rotate(-13.85deg);
+                bottom: -3.5rem;
+                right: 0;
+                background: url(https://iili.io/2wZpU12.png) center / contain no-repeat;
+            }
+
+            trophy#\34 {
+                width: 90px;
+                aspect-ratio: 300/507;
+                transform: rotate(15.6deg);
+                top: -4rem;
+                left: -1rem;
+                background: url(https://iili.io/2wZpggS.png) center / contain no-repeat;
+            }
+
+            &:has(trophy#\34) { @media screen and (max-width: 1150px) { padding-inline: 5rem; } }
+        }
+
+        .cotynew-stamp {
+            position: absolute;
+            bottom: 4rem;
+            right: 2rem;
+            width: 250px;
+            aspect-ratio: 300/152;
+            background: url(https://iili.io/2wZnXp4.png) center/contain no-repeat;
+        }
+    }
+
+    #COTYCODE.cotynew-box {
+        position: relative;
+        width: 1000px;
+        max-width: 100%;
+        margin: auto;
+        background-color: var(--coty-bg);
+        background-image: url(https://iili.io/2wsO2sI.png);
+        background-blend-mode: multiply;
+        overflow: hidden;
+
+        padding: 6rem 4rem;
+        @media screen and (max-width: 1150px) { padding: 4rem 3rem; }
+
+        font-family: 'Noto Sans Thai Looped', sans-serif;
+        font-size: clamp(14px, 1vw, 17px);
+        color: var(--coty-txt);
+
+        &::before, &::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 40px;
+            background: radial-gradient(#131313 10px, transparent 11px) 40px 50% / 40px 40px;
+        }
+
+        &::before {
+            top: 0;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        &::after {
+            bottom: 0;
+            left: 50%;
+            transform: translate(-50%, 50%);
+        }
+
+        h1 {
+            margin: 0;
+            font-family: 'Heavitas', sans-serif;
+            font-size: 4.5vw;
+            font-weight: normal;
+            line-height: 1;
+            text-transform: uppercase;
+            text-align: center;
+
+            & + br { display: none; }
+        }
+
+        .cotynew-content {
+            position: relative;
+
+            h3 { 
+                margin-block: 0 1rem;
+                text-align: center;
+
+                & + br { display: none; }
+            }
+
+            span.mycode_b { font-weight: 600 !important; }
+
+            img { border-radius: 6px; }
+
+            .cotynew-giveaway {
+                .codeblock { padding: 10px 20px; }
+
+                .cotynew-actions {
+                    display: flex;
+                    gap: 1rem;
+                    justify-content: center;
+                    margin-block-start: 1rem;
+                    font-family: 'Heavitas', sans-serif;
+                    text-transform: uppercase;
+                    text-align: center;
+
+                    button.cotynew-btn {
+                        width: 200px;
+                        min-height: 2rem;
+                        background: var(--coty-bg);
+                        color: var(--coty-txt);
+                        border: 1px solid var(--coty-txt);
+                        outline: 1px solid var(--coty-txt);
+                        outline-offset: 2px;
+                        border-radius: 0 !important;
+                        padding: 0 0.5rem;
+                        font-family: inherit !important;
+                        font-weight: inherit !important;
+                        font-size: inherit !important;
+                        text-transform: inherit !important;
+                        margin-right: 0;
+                        transition: all 0.3s ease;
+
+                        &:hover {
+                            border-color: var(--coty-primary);
+                            outline-color: var(--coty-primary);
+                            color: var(--coty-primary);
+                        }
+
+                        &:active {
+                            transform: translateY(1px);
+                        }
+                    }
+
+                    a.cotynew-btn {
+                        width: 200px;
+                        min-height: 2rem;
+                        background: var(--coty-primary);
+                        color: var(--coty-bg);
+                        border: 1px solid var(--coty-txt);
+                        outline: 1px solid var(--coty-txt);
+                        outline-offset: 2px;
+                        padding: 0 0.5rem;
+                        align-content: center;
+                        transition: all 0.3s ease;
+
+                        i.fi { font-size: 0.65em; }
+
+                        &:hover {
+                            border-color: var(--coty-primary);
+                            outline-color: var(--coty-primary);
+                            color: var(--coty-bg);
+                        }
+
+                        &:active {
+                            transform: translateY(1px);
+                        }
+                    }
+                }
+            }
+        }
+    }
+
+    #COTYREPLY.cotynew-box {
+        position: relative;
+        width: 1000px;
+        max-width: 100%;
+        margin: auto;
+        background-color: var(--coty-bg);
+        background-image: url(https://iili.io/2wsO2sI.png);
+        background-blend-mode: multiply;
+        overflow: hidden;
+
+        padding: 6rem 4rem;
+        @media screen and (max-width: 1150px) { padding: 4rem 3rem; }
+
+        font-family: 'Noto Sans Thai Looped', sans-serif;
+        font-size: clamp(14px, 1vw, 17px);
+        color: var(--coty-txt);
+
+        &::before, &::after {
+            content: "";
+            position: absolute;
+            width: 100%;
+            height: 40px;
+            background: radial-gradient(#131313 10px, transparent 11px) 40px 50% / 40px 40px;
+        }
+
+        &::before {
+            top: 0;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+
+        &::after {
+            bottom: 0;
+            left: 50%;
+            transform: translate(-50%, 50%);
+        }
+
+        .cotynew-play {
+            display: flex;
+            flex-direction: column;
+            row-gap: 2rem;
+
+            .cotynew-aka {
+                display: flex;
+                justify-content: space-between;
+                column-gap: 0.5rem;
+                font-size: 2rem;
+                line-height: 1.2;
+                font-weight: 600;
+
+                i {
+                    height: 1.5rem;
+                    @media screen and (max-width: 1150px) { height: 1.25rem; }
+                    aspect-ratio: 500/77;
+                    display: flex;
+                    gap: 4.4%;
+                    margin-block-start: 0.8rem;
+
+                    &::before {
+                        content: "character of the year";
+                        width: 59.6%;
+                        color: var(--coty-txt);
+                        font-family: 'Heavitas', sans-serif;
+                        font-size: 13px;
+                        font-weight: normal;
+                        text-align: justify;
+                        text-justify: inter-character;
+                        text-align-last: justify;
+                        line-height: 0.9;
+                        letter-spacing: -0.1em;
+                    }
+
+                    &::after {
+                        content: var(--coty-year);
+                        width: 36%;
+                        color: var(--coty-primary);
+                        font-family: 'JMH Typewriter', sans-serif;
+                        font-size: 26px;
+                        font-weight: 600;
+                        line-height: 1;
+                    }
+                }
+            }
+
+            .cotynew-content {
+                position: relative;
+                display: flex;
+                column-gap: 2rem;
+
+                span.mycode_b { font-weight: 600 !important; }
+
+                .cotynew-pic {
+                    position: relative;
+                    width: 200px;
+                    height: 200px;
+                    @media screen and (max-width: 1150px) { 
+                        width: 150px;
+                        height: 150px;
+                    }
+                    border: 1px solid var(--coty-txt);
+                    padding: 0.5rem;
+                    
+                    &::before {
+                        content: "";
+                        display: block;
+                        width: 100%;
+                        height: 100%;
+                        border: 1px solid var(--coty-txt);
+                        background: var(--coty-pic) var(--coty-pos)/var(--coty-size) no-repeat;
+                    }
+
+                    &::after {
+                        content: "";
+                        position: absolute;
+                        bottom: 0;
+                        right: 0;
+                        transform: translate(15%, 50%);
+
+                        width: 75%;
+                        aspect-ratio: 300/152;
+                        background: url(https://iili.io/2wZnXp4.png) center/contain no-repeat;
+                        filter: sepia(1) contrast(0.5);
+                        mix-blend-mode: difference;
+                    }
+                }
+
+                .cotynew-right {
+                    position: relative;
+                    flex: 1;
+                    display: flex;
+                    flex-direction: column;
+
+                    .cotynew-name {
+                        position: relative;
+                        top: 0;
+
+                        font-family: 'Caneta Script PERSONAL USE', 'KC Leftovers Plus', sans-serif;
+                        font-size: clamp(2rem, 3vw, 3rem);
+                        line-height: 1;
+                        color: var(--coty-primary);
+                    }
+
+                    .cotynew-charinfo {
+                        display: flex;
+                        justify-content: space-between;
+                        flex-wrap: wrap;
+                        border-block: 1px solid var(--coty-txt);
+                        margin-block: 0 1rem;
+
+                        .cotynew-from::before, .cotynew-owner::before {                    
+                            text-transform: uppercase;
+                            font-weight: 600;
+                        }
+
+                        .cotynew-from::before { content: "From : "; }
+                        .cotynew-owner::before { content: "Owner : "; }
+                    }
+                }
+            }
+        }
+    }
+}
