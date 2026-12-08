@@ -381,7 +381,7 @@ br:has(+ .academy-horse) { display: none; }
         padding: 2rem 0 5rem;
 
         .academy-mb {
-            margin-bottom: 2em;
+            margin-bottom: 4vw;
 
             .academy-mb-pic {
                 width: 100%;
