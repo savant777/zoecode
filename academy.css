@@ -401,6 +401,12 @@ br:has(+ .academy-horse) { display: none; }
                 text-align: center;
                 color: var(--acdm-gold);
 
+                a { 
+                    color: var(--acdm-gold) !important;
+                    transition: 0.2s ease;
+                }
+                a:hover { color: color-mix(in srgb, var(--acdm-gold) 100%, #fff 50%) !important; }
+
                 & + br { display: none; }
             }
 
