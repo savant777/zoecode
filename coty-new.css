@@ -399,7 +399,8 @@
                         &:hover {
                             border-color: var(--coty-primary);
                             outline-color: var(--coty-primary);
-                            color: var(--coty-bg);
+                            color: var(--coty-primary);
+                            background: var(--coty-bg);
                         }
 
                         &:active {
