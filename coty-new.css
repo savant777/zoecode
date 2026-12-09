@@ -370,6 +370,7 @@
                         text-transform: inherit !important;
                         margin-right: 0;
                         transition: all 0.3s ease;
+                        align-content: center;
 
                         &:hover {
                             border-color: var(--coty-primary);
