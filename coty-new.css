@@ -463,26 +463,27 @@
                 font-weight: 600;
 
                 i {
+                    width: 126px;
                     height: 1.5rem;
-                    @media screen and (max-width: 1150px) { height: 1.25rem; }
-                    aspect-ratio: 500/77;
                     display: flex;
                     gap: 4.4%;
                     margin-block-start: 0.8rem;
                     font-style: normal !important;
 
                     &::before {
-                        content: "character of the year";
+                        content: "character\Aof the year";
                         width: 59.6%;
                         color: var(--coty-txt);
                         font-family: 'Heavitas', sans-serif;
-                        font-size: 13px;
+                        font-size: 11px;
                         font-weight: normal;
                         text-align: justify;
                         text-justify: inter-character;
                         text-align-last: justify;
                         line-height: 0.9;
                         letter-spacing: -0.1em;
+                        white-space: pre;
+                        margin-top: 0.1em;
                     }
 
                     &::after {
@@ -490,7 +491,7 @@
                         width: 36%;
                         color: var(--coty-primary);
                         font-family: 'JMH Typewriter', sans-serif;
-                        font-size: 26px;
+                        font-size: 22px;
                         font-weight: 600;
                         line-height: 1;
                     }
