@@ -353,24 +353,32 @@
                     font-family: 'Heavitas', sans-serif;
                     text-transform: uppercase;
                     text-align: center;
+                    line-height: 1;
 
                     button.cotynew-btn {
                         width: 200px;
                         min-height: 2rem;
+
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
                         background: var(--coty-bg);
                         color: var(--coty-txt);
                         border: 1px solid var(--coty-txt);
                         outline: 1px solid var(--coty-txt);
                         outline-offset: 2px;
+
                         border-radius: 0 !important;
                         padding: 0 0.5rem;
+
                         font-family: inherit !important;
                         font-weight: inherit !important;
                         font-size: inherit !important;
                         text-transform: inherit !important;
                         margin-right: 0;
+
                         transition: all 0.3s ease;
-                        align-content: center;
 
                         &:hover {
                             border-color: var(--coty-primary);
@@ -386,13 +394,18 @@
                     a.cotynew-btn2 {
                         width: 200px;
                         min-height: 2rem;
+
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+
                         background: var(--coty-primary);
                         color: var(--coty-bg);
                         border: 1px solid var(--coty-txt);
                         outline: 1px solid var(--coty-txt);
                         outline-offset: 2px;
+
                         padding: 0 0.5rem;
-                        align-content: center;
                         transition: all 0.3s ease;
 
                         i.fi { font-size: 0.65em; }
