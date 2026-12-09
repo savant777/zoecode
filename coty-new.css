@@ -94,6 +94,14 @@
         & + br { display: none; }
     }
 
+    h2.cotynew-title {
+        margin-block: -1rem 2rem;
+        font-family: 'Noto Sans Thai Looped', sans-serif;
+        text-align: center;
+
+        & + br { display: none; }
+    }
+
     #COTYTHREAD.cotynew-box {
         position: relative;
         width: 1000px;
