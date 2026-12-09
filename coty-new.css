@@ -19,6 +19,8 @@
     --coty-txt: #000;
     --coty-primary: #c83939;
 
+    --coty-year: '2026';
+
     interpolate-size: allow-keywords;
 }
 
@@ -170,21 +172,23 @@
                 margin-block: 3vw;
                 column-gap: 0.7em;
 
-                p {
+                &::before {
+                    content: "Batch\ANo.";
+                    display: block;
                     margin: 0;
                     text-transform: uppercase;
                     font-size: min(0.9vw, 1rem);
                     margin-bottom: 1em;
                 }
 
-                h2 {
+                &::after {
+                    content: var(--coty-year);
+                    display: block;
                     margin: 0;
                     font-family: 'JMH Typewriter', sans-serif;
                     font-size: clamp(52px, 5vw, 84px);
                     font-weight: 500;
                     color: var(--coty-primary);
-
-                    & + br { display: none; }
                 }
             }
         }
