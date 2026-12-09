@@ -179,6 +179,7 @@
                     text-transform: uppercase;
                     font-size: min(0.9vw, 1rem);
                     margin-bottom: 1em;
+                    white-space: pre;
                 }
 
                 &::after {
