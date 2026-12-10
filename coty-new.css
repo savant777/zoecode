@@ -95,11 +95,13 @@
     }
 
     h2.cotynew-title {
-        margin-block: -1rem 2rem;
+        margin-block: 2rem;
         font-family: 'Noto Sans Thai Looped', sans-serif;
         text-align: center;
 
         & + br { display: none; }
+
+        &:first-of-type { margin-block: -1rem 2rem; }
     }
 
     #COTYTHREAD.cotynew-box {
