@@ -60,6 +60,7 @@
         width: 650px;
         max-width: 100%;
         margin: auto;
+        color: var(--atg-txt);
         background: var(--atg-bg);
         border: 1px solid var(--atg-border);
         border-radius: 3rem;
