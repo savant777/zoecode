@@ -116,6 +116,7 @@
                 margin-bottom: 1.5rem;
 
                 &:last-of-type { margin-bottom: 0; }
+                & + br { display: none; }
 
                 .atg-ans { margin-top: 1rem; }
             }
