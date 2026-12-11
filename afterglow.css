@@ -1,0 +1,159 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans+Code:ital,wght,MONO@0,300..800,1;1,300..800,1&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+:root {
+    --atg-bg: #202020;
+    --atg-border: #33333340;
+    --atg-txt: #ffffff;
+    --atg-btnbg: #22222240;
+
+    --atg-pic: gray;
+    --atg-pos: center;
+    --atg-size: cover;
+}
+
+#Afterglow { position: relative; }
+#Afterglow * { box-sizing: border-box; }
+
+#Afterglow > a:first-child[href="https://discord.com/users/625292873914515456/"] {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: block;
+    width: max-content;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font: normal normal x-small/12px 'Google Sans Code', monospace;
+    letter-spacing: normal;
+    white-space: nowrap;
+    color: gray !important;
+    text-decoration: none;
+}
+
+#Afterglow > a:first-child[href="https://discord.com/users/625292873914515456/"] ~ div:first-child { position: relative; }
+  
+#Afterglow::after {
+    content: "";
+    display: block;
+    height: 1rem;
+}
+
+#Afterglow > a:first-child[href="https://discord.com/users/625292873914515456/"]::after {
+    content: "z_";
+    display: block;
+}
+  
+#Afterglow:hover > a:first-child[href="https://discord.com/users/625292873914515456/"]::after {
+    content: "©zzzcode_";
+    font: normal 400 x-small/12px 'Google Sans Code', monospace;
+    font-variant: normal;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+#Afterglow {
+    .atg-box {
+        width: 650px;
+        max-width: 100%;
+        margin: auto;
+        background: var(--atg-bg);
+        border: 1px solid var(--atg-border);
+        border-radius: 3rem;
+        padding: 1.5rem;
+        overflow: hidden;
+        
+        font-family: 'Google Sans', sans-serif;
+        font-size: 1rem;
+
+        .atg-head {
+            position: relative;
+            z-index: 2;
+
+            margin-block: 1rem 1.5rem;
+            padding-inline: 1.5rem;
+            font-family: 'Montserrat', 'Google Sans', sans-serif;
+            line-height: 0.8;
+
+            h1 { margin: 0; }
+            h1 + br { display: none; }
+            p { margin-block: 1em 0; }
+        }
+
+        .atg-pic {
+            position: relative;
+            width: 100%;
+            aspect-ratio: 16/9;
+            
+            &::before, &::after {
+                content: "";
+                display: block;
+                position: absolute;
+                inset: 0;
+                background: var(--atg-pic) var(--atg-pos)/var(--atg-size) no-repeat;
+                border-radius: 1.5rem;
+            }
+
+            &::before {
+                filter: blur(1rem) blur(2.5rem) opacity(0.95);
+                transform: scale(1.1) translateY(3%);
+            }
+        }
+
+        .atg-content {
+            position: relative;
+            z-index: 2;
+            margin-block: 1.5rem 0.5rem;
+
+            details.atg-boxx {
+                background: var(--atg-btnbg);
+                border: 1px solid var(--atg-border);
+                border-radius: 1.5rem;
+                padding: 1rem 1.5rem;
+                margin-bottom: 1.5rem;
+
+                &:last-of-type { margin-bottom: 0; }
+
+                .atg-ans { margin-top: 1rem; }
+            }
+
+            details.atg-boxx > br:first-of-type { display: none; }
+            details.atg-boxx > summary {
+                list-style: none;
+                cursor: pointer;
+                font-weight: bold;
+                letter-spacing: 0.05em;
+            }
+            details.atg-boxx > summary::marker, 
+            details.atg-boxx > summary::-webkit-details-marker,
+            details.atg-boxx > summary + br { display: none; }
+
+            details.atg-boxx::details-content {
+                height: 0;
+                overflow: hidden;
+                transition: height 0.3s ease-in-out, content-visibility 0.3s allow-discrete;
+            }
+
+            details.atg-boxx[open]::details-content { height: auto; }
+
+            .atg-role {
+                padding-inline: 1.5rem;
+                margin-bottom: 1.5rem;
+            }
+
+            .atg-ps {
+                display: flex;
+                column-gap: 0.5rem;
+                background: var(--atg-btnbg);
+                border: 1px solid var(--atg-border);
+                border-radius: 1.5rem;
+                padding: 1rem 1.5rem;
+
+                b { letter-spacing: 0.05em; }
+            }
+        }
+    }
+}
