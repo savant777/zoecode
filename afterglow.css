@@ -10,6 +10,8 @@
     --atg-pic: gray;
     --atg-pos: center;
     --atg-size: cover;
+
+    interpolate-size: allow-keywords;
 }
 
 #Afterglow { position: relative; }
