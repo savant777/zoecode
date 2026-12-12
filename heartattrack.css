@@ -1,0 +1,191 @@
+@import url('https://fonts.googleapis.com/css2?family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+@import url('https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css');
+
+:root {
+    --atg-bg: #202020;
+    --atg-border: #33333340;
+    --atg-txt: #ffffff;
+    --atg-btnbg: #22222240;
+
+    --atg-pic: gray;
+    --atg-pos: center;
+    --atg-size: cover;
+
+    interpolate-size: allow-keywords;
+}
+
+@keyframes hatk-play {
+    0% { rotate: 0deg; }
+    100% { rotate: 360deg; }
+}
+
+@-webkit-keyframes hatk-play {
+    0% { rotate: 0deg; }
+    100% { rotate: 360deg; }
+}
+
+#HeartAtTrack { position: relative; }
+#HeartAtTrack * { box-sizing: border-box; }
+
+#HeartAtTrack > a:first-child[href="https://discord.com/users/625292873914515456/"] {
+    position: absolute;
+    z-index: 1;
+    bottom: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    display: block;
+    width: max-content;
+    height: auto;
+    margin: 0;
+    padding: 0;
+    border: 0;
+    font: normal normal x-small/12px 'Google Sans Code', monospace;
+    letter-spacing: normal;
+    white-space: nowrap;
+    color: gray !important;
+    text-decoration: none;
+}
+
+#HeartAtTrack > a:first-child[href="https://discord.com/users/625292873914515456/"] ~ div:first-child { position: relative; }
+  
+#HeartAtTrack::after {
+    content: "";
+    display: block;
+    height: 1rem;
+}
+
+#HeartAtTrack > a:first-child[href="https://discord.com/users/625292873914515456/"]::after {
+    content: "z_";
+    display: block;
+}
+  
+#HeartAtTrack:hover > a:first-child[href="https://discord.com/users/625292873914515456/"]::after {
+    content: "©zzzcode_";
+    font: normal 400 x-small/12px 'Google Sans Code', monospace;
+    font-variant: normal;
+    letter-spacing: normal;
+    text-transform: none;
+}
+
+#HeartAtTrack {
+    .hatk-box {
+        width: 600px;
+        max-width: 100%;
+        margin: auto;
+        font-family: 'Google Sans', sans-serif;
+
+        p.hatk-desc {
+            margin-block-start: 0;
+            opacity: 0.6;
+            text-align: center;
+
+            i.fi {
+                font-size: 0.8em;
+                margin-inline: 0.4em;
+            }
+        }
+
+        .hatk-player {
+            position: relative;
+            width: 20rem;
+            min-height: 20rem;
+            margin: auto;
+            border-radius: 4rem;
+            background: var(--hatk-bg);
+            color: var(--hatk-txt);
+            padding: 11.5rem 2rem 2rem;
+            overflow: hidden;
+            
+            display: flex;
+            flex-direction: column;
+            row-gap: 0.5rem;
+            align-items: center;
+            
+            font-family: 'Montserrat', 'Google Sans', sans-serif;
+            text-align: center;
+
+            .hatk-cd {
+                position: absolute;
+                width: 20rem;
+                aspect-ratio: 1;
+                top: 0;
+                left: 50%;
+                transform: translate(-50%, -50%);
+                filter: drop-shadow(0 1px 2px rgba(0,0,0,0.8)) drop-shadow(0 4px 8px rgba(0,0,0,0.6)) drop-shadow(0 16px 32px rgba(0,0,0,0.4));
+
+                animation: hatk-play 5s linear infinite;
+
+                &::before, &::after {
+                    content: "";
+                    display: block;
+                    position: absolute;
+                    inset: 0;
+                }
+
+                &::before { background: url(https://iili.io/oTc8i0v.png) center/contain no-repeat; }
+
+                &::after {
+                    background: var(--hatk-cd) var(--hatk-pos)/var(--hatk-size) no-repeat;
+                    mask: url(https://res.cloudinary.com/dx4da8o3m/cd-out_rdus5q.png) center/contain no-repeat;
+                    -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/cd-out_rdus5q.png) center/contain no-repeat;
+                    opacity: 0.8;
+                }
+            }
+
+            i.fi-sr-waveform-path {
+                font-size: 1.5rem;
+                opacity: 0.6;
+
+                & + br { display: none; }
+            }
+
+            h2 {
+                margin: 0;
+                font-size: 1rem;
+                line-height: 1.2em;
+                opacity: 0.6;
+
+                & + br { display: none; }
+            }
+
+            h1 {
+                margin: 0;
+                font-size: 1.5rem;
+                line-height: 1.2em;
+
+                & + br { display: none; }
+            }
+
+            iframe[src*="youtube"] {
+                aspect-ratio: 16/9;
+                width: 15rem;
+                position: absolute;
+                z-index: 2;
+                bottom: -2.2rem;
+                opacity: 0.0001;
+            }
+
+            iframe[src*="soundcloud"] {
+                width: 20rem;
+                height: 166px !important;
+                overflow: hidden;
+                position: absolute;
+                z-index: 2;
+                left: calc(50% - 2rem);
+                bottom: -6.4rem;
+                opacity: 0.0001;
+            }
+
+            i.fi-sr-play {
+                opacity: 0.6;
+
+                & + br { display: none; }
+            }
+        }
+
+        .hatk-content {
+            margin-top: 2em;
+            text-align: justify;
+        }
+    }
+}
