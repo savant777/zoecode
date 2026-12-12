@@ -2,14 +2,12 @@
 @import url('https://cdn-uicons.flaticon.com/4.0.0/uicons-solid-rounded/css/uicons-solid-rounded.css');
 
 :root {
-    --atg-bg: #202020;
-    --atg-border: #33333340;
-    --atg-txt: #ffffff;
-    --atg-btnbg: #22222240;
+    --hatk-bg: #ccc;
+    --hatk-txt: #333;
 
-    --atg-pic: gray;
-    --atg-pos: center;
-    --atg-size: cover;
+    --hatk-cd: gray;
+    --hatk-pos: center;
+    --hatk-size: cover;
 
     interpolate-size: allow-keywords;
 }
