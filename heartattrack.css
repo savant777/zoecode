@@ -111,22 +111,22 @@
                 transform: translate(-50%, -50%);
                 filter: drop-shadow(0 1px 2px rgba(0,0,0,0.8)) drop-shadow(0 4px 8px rgba(0,0,0,0.6)) drop-shadow(0 16px 32px rgba(0,0,0,0.4));
 
-                animation: hatk-play 5s linear infinite;
-
                 &::before, &::after {
                     content: "";
                     display: block;
                     position: absolute;
                     inset: 0;
+                    animation: hatk-play 5s linear infinite;
                 }
 
-                &::before { background: url(https://iili.io/oTc8i0v.png) center/contain no-repeat; }
+                &::before { background: url(https://iili.io/oT0h0rB.png) center/contain no-repeat; }
 
                 &::after {
                     background: var(--hatk-cd) var(--hatk-pos)/var(--hatk-size) no-repeat;
-                    mask: url(https://res.cloudinary.com/dx4da8o3m/cd-out_rdus5q.png) center/contain no-repeat;
-                    -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/cd-out_rdus5q.png) center/contain no-repeat;
-                    opacity: 0.8;
+                    mask: url(https://res.cloudinary.com/dx4da8o3m/cd-out_gawogl.png) center/contain no-repeat;
+                    -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/cd-out_gawogl.png) center/contain no-repeat;
+                    opacity: 0.9;
+                    mix-blend-mode: multiply;
                 }
             }
 
