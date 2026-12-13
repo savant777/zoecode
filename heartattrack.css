@@ -83,6 +83,8 @@
             }
         }
 
+        p.hatk-desc:not(:has(~ .hatk-player iframe)) { display: none; }
+
         .hatk-player {
             position: relative;
             width: 20rem;
