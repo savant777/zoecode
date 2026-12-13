@@ -127,8 +127,7 @@
                     background: var(--hatk-cd) var(--hatk-pos)/var(--hatk-size) no-repeat;
                     mask: url(https://res.cloudinary.com/dx4da8o3m/cd-out_gawogl.png) center/contain no-repeat;
                     -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/cd-out_gawogl.png) center/contain no-repeat;
-                    opacity: 0.9;
-                    mix-blend-mode: multiply;
+                    opacity: 0.85;
                 }
             }
 
