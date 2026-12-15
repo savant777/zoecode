@@ -374,6 +374,9 @@
         }
     }
 
+    summary::-webkit-details-marker { display: none; }
+    summary::marker{ content: ""; }
+
     details.memorybox {
         width: 100%;
         margin: 0;
@@ -386,9 +389,6 @@
             text-align: center;
             padding: 0 0 15px;
 
-            &::-webkit-details-marker { display: none; }
-            &::marker{ content: ""; }
-
             .memorygift {
                 position: relative;
                 width: 250px;
@@ -396,7 +396,7 @@
                 height: 215px;
                 margin: 5px auto 0;
                 transform-origin: 50% 85%;
-                transition: .5s ease;
+                transition: .5s ease both;
 
                 &::before {
                     content: "";
@@ -721,8 +721,8 @@
 
         .memoryinside {
             animation: memoryreveal .7s ease both;
-            details.memorywrapped > summary::after { content: "Click to hide my photo ♡"; }
-            details.memorywrapped .wrappedphoto  { animation: memoryreveal .5s ease both; }
+            details.memorywrapped[open] > summary::after { content: "Click to hide my photo ♡"; }
+            details.memorywrapped[open] .wrappedphoto  { animation: memoryreveal .5s ease both; }
         }
     }
 }
