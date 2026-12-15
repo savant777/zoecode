@@ -621,7 +621,7 @@
                             transform: translateX(-50%) rotate(6deg);
                             width: 90px;
                             height: 25px;
-                            background: repeating-linear-gradient(90deg, var(--mmfr-ribbon) 0px, var(--mmfr-ribbon) 8px, var(--mmfr-ribbonlight) 8px, var(--mmfr-ribbonlight) 12px);
+                            background: repeating-linear-gradient(90deg, var(--mmrf-ribbon) 0px, var(--mmrf-ribbon) 8px, var(--mmrf-ribbonlight) 8px, var(--mmrf-ribbonlight) 12px);
                             opacity: .8;
                             z-index: 1;
                         }
@@ -634,7 +634,7 @@
 
                         .wrappedphototxt {
                             font-family: 'Balsamiq Sans', sans-serif;
-                            color: var(--mmfr-main);
+                            color: var(--mmrf-main);
                             font-size: 15px;
                             margin-top: 10px;
                         }
@@ -654,19 +654,19 @@
                 width: 100%;
 
                 .memorycard {
-                    border: 1px dashed var(--mmfr-accent);
+                    border: 1px dashed var(--mmrf-accent);
                     border-radius: 15px;
                     padding: 18px;
                     margin: 20px 0;
-                    background: var(--mmfr-card);
+                    background: var(--mmrf-card);
 
-                    &:nth-of-type(3n+1) { --card:var(--mmfr-card1); --accent:var(--mmfr-accent1); }
-                    &:nth-of-type(3n+2) { --card:var(--mmfr-card2); --accent:var(--mmfr-accent2); }
-                    &:nth-of-type(3n+3) { --card:var(--mmfr-card3); --accent:var(--mmfr-accent3); }
+                    &:nth-of-type(3n+1) { --card:var(--mmrf-card1); --accent:var(--mmrf-accent1); }
+                    &:nth-of-type(3n+2) { --card:var(--mmrf-card2); --accent:var(--mmrf-accent2); }
+                    &:nth-of-type(3n+3) { --card:var(--mmrf-card3); --accent:var(--mmrf-accent3); }
 
                     .memorynumber {
                         font-family: 'Nunito', sans-serif;
-                        color: var(--mmfr-accent);
+                        color: var(--mmrf-accent);
                         font-size: 11px;
                         font-weight: 800;
                         letter-spacing: 2px;
@@ -674,7 +674,7 @@
 
                     .memoryheading {
                         font-family: 'Balsamiq Sans', sans-serif;
-                        color: var(--mmfr-accent);
+                        color: var(--mmrf-accent);
                         font-size: 26px;
                         font-weight: 700;
                         line-height: 1.4;
@@ -689,7 +689,7 @@
 
                         .memoryquestion {
                             font-weight: bold;
-                            color: var(--mmfr-accent);
+                            color: var(--mmrf-accent);
                             margin-bottom: 12px;
                         }
 
