@@ -83,8 +83,8 @@
             width: 100%;
             aspect-ratio: 487/310;
             background: var(--type-bg);
-            -webkit-mask: url(https://iili.io/fGaDFf4.png) top center/100% no-repeat;
-            mask: url(https://iili.io/fGaDFf4.png) top center/100% no-repeat;
+            -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/fGaDFf4_w3nlc2.png) top center/100% no-repeat;
+            mask: url(https://res.cloudinary.com/dx4da8o3m/fGaDFf4_w3nlc2.png) top center/100% no-repeat;
         }
 
         .type-head {
