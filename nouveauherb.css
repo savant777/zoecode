@@ -97,8 +97,8 @@
 
         nvl {
             background: var(--nvherb-leaf);
-            mask: url(https://iili.io/BtoRG5u.png) center/contain no-repeat;
-            -webkit-mask: url(https://iili.io/BtoRG5u.png) center/contain no-repeat;
+            mask: url(https://res.cloudinary.com/dx4da8o3m/BtoRG5u_vtylcy.png) center/contain no-repeat;
+            -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/BtoRG5u_vtylcy.png) center/contain no-repeat;
 
             &:nth-of-type(1) {
                 top: 0;
@@ -126,8 +126,8 @@
 
         nvf {
             background: var(--nvherb-flower);
-            mask: url(https://iili.io/BtoRMOb.png) center/contain no-repeat;
-            -webkit-mask: url(https://iili.io/BtoRMOb.png) center/contain no-repeat;
+            mask: url(https://res.cloudinary.com/dx4da8o3m/BtoRMOb_sqf0cp.png) center/contain no-repeat;
+            -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/BtoRMOb_sqf0cp.png) center/contain no-repeat;
 
             &:nth-of-type(1) {
                 top: 0;
@@ -190,8 +190,8 @@
                 position: absolute;
                 inset: 0;
                 background: var(--nvherb-leaf);
-                mask: url(https://iili.io/BtoRVbj.png) center/contain no-repeat;
-                -webkit-mask: url(https://iili.io/BtoRVbj.png) center/contain no-repeat;
+                mask: url(https://res.cloudinary.com/dx4da8o3m/BtoRVbj_km61m3.png) center/contain no-repeat;
+                -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/BtoRVbj_km61m3.png) center/contain no-repeat;
             }
 
             &::before, &::after {
@@ -202,13 +202,13 @@
             }
 
             &::before {
-                mask: url(https://iili.io/BtoREJe.png) center/contain no-repeat;
-                -webkit-mask: url(https://iili.io/BtoREJe.png) center/contain no-repeat;
+                mask: url(https://res.cloudinary.com/dx4da8o3m/BtoREJe_ctzuf0.png) center/contain no-repeat;
+                -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/BtoREJe_ctzuf0.png) center/contain no-repeat;
             }
 
             &::after {
-                mask: url(https://iili.io/BtoR0g9.png) center/contain no-repeat;
-                -webkit-mask: url(https://iili.io/BtoR0g9.png) center/contain no-repeat;
+                mask: url(https://res.cloudinary.com/dx4da8o3m/BtoR0g9_thqwpa.png) center/contain no-repeat;
+                -webkit-mask: url(https://res.cloudinary.com/dx4da8o3m/BtoR0g9_thqwpa.png) center/contain no-repeat;
                 mix-blend-mode: multiply;
             }
         }
