@@ -509,6 +509,7 @@
                         }
 
                         &:hover::after { text-decoration: underline 1px; }
+                        & + br { display: none; }
                     }
 
                     .sptf2-cards-set {
