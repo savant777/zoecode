@@ -164,7 +164,7 @@
                 font-size: 0.8125rem;
                 gap: 4px;
 
-                a.sptf2-acc {
+                .sptf2-acc {
                     display: flex;
                     gap: 4px;
                     align-items: center;
