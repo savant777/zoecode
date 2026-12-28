@@ -222,8 +222,6 @@
                     align-items: center;
                     justify-content: center;
 
-                    input[type="checkbox"] { display: none; }
-
                     &::before {
                         content: "play_arrow";
                         font-family: "Material Symbols Outlined";
@@ -244,8 +242,6 @@
                     width: 1.5rem;
                     height: 1.5rem;
                     cursor: pointer;
-
-                    input[type="checkbox"] { display: none; }
 
                     &.fav {
                         color: hsla(0, 0%, 100%, .7);
