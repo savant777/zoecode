@@ -557,7 +557,7 @@
                     row-gap: 0;
 
                     &[type="square"] .sptf2-card > .sptf2-cardin .sptf2-pic { border-radius: 6px; }
-                    &[type="circle"] .sptf2-card > .sptf2-cardin .sptf2-pic { border-radius: 50%; }
+                    &[type="circle"] .sptf2-card > .sptf2-cardin .sptf2-pic { border-radius: 50%; padding: 0; }
 
                     .sptf2-card {
                         min-width: 0;
