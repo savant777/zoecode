@@ -351,6 +351,8 @@
                             white-space: nowrap;
                             font-variation-settings: 'FILL' 1;
                         }
+
+                        & + br { display: none; }
                     }
 
                     .sptf2-text {
