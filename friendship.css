@@ -94,8 +94,10 @@
             padding: 1rem;
 
             &[img] {
+                width: 100%;
                 max-width: 256px;
-                min-height: calc(256px * 4/3);
+                aspect-ratio: 3 / 4;
+                align-self: start;
 
                 &::before {
                     content: "";
