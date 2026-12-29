@@ -115,7 +115,7 @@
                     background: var(--frshp-bgclr);
                     border-radius: 1rem;
                     color: var(--frshp-txtclr);
-                    padding: 1rem;
+                    padding: 2rem;
 
                     h1 {
                         font-family: 'Prompt', sans-serif;
